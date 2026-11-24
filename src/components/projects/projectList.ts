@@ -54,7 +54,7 @@ export const projectList: Project[] = [
         ],
         challenge: 'I wanted a place to share creative work as an experimental \'shout into the void\', free of metrics, with bios as the place to point people toward other platforms. On the technical side, I hardened the API with validation on every route, consistent response shapes, and a dedicated pass trying to break my own app. My biggest learning opportunities were maintaining consistent data shapes as I added features and learning about different strategies (and their drawbacks/advantages) for authentication.',
         outcome: 'Version one is deployed on Netlify, with audio support, read-endpoint rate limiting, and react-query still on the roadmap. I\'m now far more confident in React and Node. Early feedback from friends, that they felt their art \'isn\'t good enough\', taught me that removing metrics doesn\'t remove the pressure of being seen, and that\'s what I\'d design around next. I also want to add further customization options for user profiles.',
-        viewLink: 'https://graceful-longma-d2fa65.netlify.app/',
+        viewLink: 'https://the-end-is-nigh.netlify.app/',
         githubLink: 'https://github.com/Wrendm/the-end-times'
     },
     {
